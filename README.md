@@ -110,3 +110,7 @@ The Bluetooth protocol was worked out by others. This project only uses what the
 - [andiikaa/brio-bluetooth](https://github.com/andiikaa/brio-bluetooth): the Rust project that the crate above started from
 
 The behaviour of an engine depends on its firmware version, and those notes date from 2023, so details may differ on newer engines.
+
+## Licence
+
+No licence has been chosen yet, so all rights are reserved for now. You are welcome to read the code; please ask before reusing or redistributing it.
